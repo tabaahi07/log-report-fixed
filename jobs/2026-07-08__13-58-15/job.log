@@ -1,0 +1,17 @@
+Skipping image OS validation for hb__2e36544a079d5161593b164bb5659bd1: docker inspect returned 1
+Collecting main service artifacts
+Failed to download artifact '/app/report.json' from service 'main' (best-effort)
+Traceback (most recent call last):
+  File "C:\Users\Sudha\AppData\Roaming\uv\tools\harbor\Lib\site-packages\harbor\trial\artifact_handler.py", line 330, in _download_artifact
+    await source_env.service_download_file(
+  File "C:\Users\Sudha\AppData\Roaming\uv\tools\harbor\Lib\site-packages\harbor\environments\docker\docker.py", line 1025, in service_download_file
+    await self.download_file(source_path, target_path)
+  File "C:\Users\Sudha\AppData\Roaming\uv\tools\harbor\Lib\site-packages\harbor\environments\docker\docker.py", line 1010, in download_file
+    await self._platform.download_file(source_path, target_path)
+  File "C:\Users\Sudha\AppData\Roaming\uv\tools\harbor\Lib\site-packages\harbor\environments\docker\docker_unix.py", line 185, in download_file
+    await self._env._run_docker_compose_command(
+  File "C:\Users\Sudha\AppData\Roaming\uv\tools\harbor\Lib\site-packages\harbor\environments\docker\docker.py", line 631, in _run_docker_compose_command
+    raise RuntimeError(
+RuntimeError: Docker compose command failed for environment log-report. Command: docker compose --project-name log-report__mezrbgv__env --project-directory C:\Users\Sudha\Downloads\fix-task-broken\log-report\environment -f C:\Users\Sudha\AppData\Local\Temp\tmpli3hv0hk\log-report__mEZrbgV__env-docker-compose-resources.json -f C:\Users\Sudha\AppData\Roaming\uv\tools\harbor\Lib\site-packages\harbor\environments\docker\docker-compose-build.yaml -f C:\Users\Sudha\AppData\Local\Temp\tmpwiollb1w\docker-compose-mounts.json cp main:/app/report.json jobs\2026-07-08__13-58-15\log-report__mEZrbgV\artifacts\app\report.json. Return code: 1. Stdout:  log-report__mezrbgv__env-main-1 copy log-report__mezrbgv__env-main-1:/app/report.json to jobs\2026-07-08__13-58-15\log-report__mEZrbgV\artifacts\app\report.json Copying
+Error response from daemon: Could not find the file /app/report.json in container 640b2f6db5f44c1673fd09c0ebe8f779422337bf3c65ba51bb737eba356f6d69
+. Stderr: None. 
